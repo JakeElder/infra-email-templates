@@ -79,7 +79,7 @@ jobs:
     if: needs.version.outputs.release == 'true'
     steps:
       - uses: actions/checkout@v4
-      - name: build + push catalog image
+      - name: build + push image
         env:
           VERSION: ${{ needs.version.outputs.version }}
         run: |
