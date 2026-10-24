@@ -1,0 +1,46 @@
+{
+  "name": "@infra/email-templates",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "publishConfig": {
+    "registry": "http://10.10.0.31:3000/api/packages/infra/npm/"
+  },
+  "scripts": {
+    "emails": "email dev --dir src/templates",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write src tests"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "overrides": {
+    "motion-dom": "12.23.21",
+    "motion-utils": "12.23.28"
+  },
+  "dependencies": {
+    "@react-email/components": "^1.0.12",
+    "@react-email/render": "^2.1.1"
+  },
+  "devDependencies": {
+    "@react-email/preview-server": "4.3.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "19.3.0",
+    "bun-types": "^1.4.4",
+    "prettier": "^3.9.10",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-email": "4.3.2",
+    "typescript": "^7.0.2"
+  }
+}

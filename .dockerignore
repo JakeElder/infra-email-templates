@@ -1,0 +1,9 @@
+.git/
+.npmrc
+node_modules/
+dist/
+.react-email/
+helm-charts/
+.gitea/
+.chglog/
+.tmuxinator.yml

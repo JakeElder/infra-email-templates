@@ -1,0 +1,23 @@
+image:
+  repository: 10.10.0.31:3000/infra/email-templates
+  tag: "0.1.0"
+
+imagePullSecrets:
+  - name: gitea-registry
+
+replicas: 1
+
+# The Next.js preview server is the heaviest thing in ns mail.
+resources:
+  requests:
+    cpu: 50m
+    memory: 256Mi
+  limits:
+    memory: 512Mi
+
+nodeSelector:
+  nodepool: workloads
+tolerations:
+  - key: node-role.kubernetes.io/workloads
+    operator: Exists
+    effect: NoSchedule
