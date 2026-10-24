@@ -24,11 +24,14 @@ RUN npm install motion-dom@12.23.21 motion-utils@12.23.28 && npm run build
 
 # Runtime is the standalone server plus the SSG'd pages. Preview pages are
 # prerendered at build time, so the templates dir is not needed at runtime.
+# standalone mirrors the project layout: the app nests at .react-email/ (its
+# Next root) and expects its static assets back under .react-email/.next.
 # HOSTNAME: the standalone server binds loopback by default.
 FROM node:22-slim
 WORKDIR /app
 COPY --from=build --chown=node:node /src/.react-email/.next/standalone ./
-COPY --from=build --chown=node:node /src/.react-email/.next/static ./.next/static
+COPY --from=build --chown=node:node /src/.react-email/.next/static ./.react-email/.next/static
+WORKDIR /app/.react-email
 USER node
 EXPOSE 3000
 ENV HOSTNAME=0.0.0.0 PORT=3000
