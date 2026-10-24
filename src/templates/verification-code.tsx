@@ -5,14 +5,21 @@ import type { ComponentType } from "react";
 // preview form from PreviewProps hung on the component.
 type TemplateComponent<P> = ComponentType<P> & { PreviewProps?: P };
 
+// System stack, no web font: Gmail/Outlook-Windows ignore web fonts anyway,
+// so this is what most recipients see by construction.
+const fontFamily =
+  "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+
 export const VerificationCode: TemplateComponent<{ code: string }> = ({
   code,
 }) => {
   return (
     <Html>
-      <Heading>Your 2pm verification code</Heading>
-      <Text style={{ fontSize: 32, letterSpacing: 4 }}>{code}</Text>
-      <Text>Expires in 10 minutes. Never requested it? Ignore this.</Text>
+      <Heading style={{ fontFamily }}>Your 2pm verification code</Heading>
+      <Text style={{ fontFamily, fontSize: 32, letterSpacing: 4 }}>{code}</Text>
+      <Text style={{ fontFamily }}>
+        Expires in 10 minutes. Never requested it? Ignore this.
+      </Text>
     </Html>
   );
 };
