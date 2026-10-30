@@ -1,0 +1,43 @@
+name: prerelease
+
+# Develop publishes immutable npm prereleases under the dev dist-tag. The
+# catalog image and deployment are stable-release concerns for main.
+on:
+  push:
+    branches: [develop]
+
+concurrency:
+  group: prerelease-develop
+  cancel-in-progress: false
+
+jobs:
+  prerelease:
+    runs-on: self-hosted
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: test + typecheck + build
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD":/src -w /src \
+            oven/bun:1.4.3 \
+            sh -c "bun install --frozen-lockfile && bun test && bun run typecheck && bun run build"
+
+      - name: compute prerelease version
+        run: |
+          set -e
+          NEXT="$(svu next --always | sed 's/^v//')"
+          echo "VERSION=${NEXT}-dev.${GITHUB_SHA::12}" >> "$GITHUB_ENV"
+
+      - name: publish prerelease to gitea npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_WRITE_TOKEN }}
+        run: |
+          set -e
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD":/src -w /src \
+            -e NODE_AUTH_TOKEN -e VERSION \
+            node:22-slim \
+            sh -c "npm version $VERSION --no-git-tag-version --allow-same-version && npm publish --tag dev"
+

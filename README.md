@@ -17,6 +17,10 @@ build of that same preview server:
 kubectl port-forward -n mail svc/infra-email-templates-svc 3000:80
 ```
 
-CI on main: verify -> svu version -> parallel npm publish + catalog image
--> release commit/tag/chart bump. Docker builds of consumers fetch the
-package with a read-scoped token (BuildKit secret, `NPM_READ_TOKEN`).
+CI on `develop`: verify -> `<next>-dev.<sha>` npm prerelease under the `dev`
+dist-tag. Use the local `bun run emails` server for prerelease previews; no
+catalog image or deployment is produced. The prerelease package version is not
+committed and no git tag is created. CI on `main`: verify -> `svu` stable
+version -> parallel npm latest + catalog image -> release commit/tag/chart
+bump. Docker builds of consumers fetch the package with a read-scoped token
+(BuildKit secret, `NPM_READ_TOKEN`).
