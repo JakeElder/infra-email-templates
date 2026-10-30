@@ -29,7 +29,9 @@ jobs:
         run: |
           set -e
           NEXT="$(svu next --always | sed 's/^v//')"
-          echo "VERSION=${NEXT}-dev.${GITHUB_SHA::12}" >> "$GITHUB_ENV"
+          VERSION="${NEXT}-dev.${GITHUB_SHA::12}"
+          echo "computed prerelease version: $VERSION"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
 
       - name: publish prerelease to gitea npm
         env:
