@@ -31,38 +31,44 @@ const Logo = () => (
   />
 );
 
-const OtpCode = ({ code }: { code: string }) => (
-  <div
-    aria-label={`Verification code ${code}`}
-    style={{ fontSize: 0, lineHeight: 0, whiteSpace: "nowrap" }}
-  >
-    {code.split("").map((digit, index) => (
-      <span
-        key={index}
-        style={{
-          display: "inline-block",
-          boxSizing: "border-box",
-          width: 30,
-          height: 36,
-          marginRight: index < code.length - 1 ? 6 : 0,
-          padding: 0,
-          background: "#ffffff",
-          border: "1px solid #d3d5d8",
-          borderColor: "#d3d5d8",
-          borderRadius: 4,
-          color: "#393c41",
-          fontFamily: monoFontFamily,
-          fontSize: 16,
-          lineHeight: "34px",
-          textAlign: "center",
-          verticalAlign: "middle",
-        }}
-      >
-        {digit}
-      </span>
-    ))}
-  </div>
-);
+const OtpCode = ({ code }: { code: string }) => {
+  if (!/^\d+$/.test(code)) {
+    throw new Error("Verification code must contain digits only");
+  }
+
+  const digits = code
+    .split("")
+    .map((digit, index) => {
+      const style = [
+        "display:inline-block",
+        "box-sizing:border-box",
+        "width:30px",
+        "height:36px",
+        `margin-right:${index < code.length - 1 ? "6px" : "0"}`,
+        "padding:0",
+        "background:#ffffff",
+        "border:1px solid #d3d5d8",
+        "border-color:#d3d5d8",
+        "border-radius:4px",
+        "color:#393c41",
+        `font-family:${monoFontFamily}`,
+        "font-size:16px",
+        "line-height:34px",
+        "text-align:center",
+        "vertical-align:middle",
+      ].join(";");
+      return `<span style="${style}">${digit}</span>`;
+    })
+    .join("<!-- -->");
+
+  return (
+    <div
+      aria-label={`Verification code ${code}`}
+      style={{ fontSize: 0, lineHeight: 0, whiteSpace: "nowrap" }}
+      dangerouslySetInnerHTML={{ __html: digits }}
+    />
+  );
+};
 
 export const VerificationCode: TemplateComponent<{
   code: string;
@@ -81,7 +87,7 @@ export const VerificationCode: TemplateComponent<{
           fontWeight: 400,
         }}
       >
-        <Section style={{ width: "100%", borderBottom: "1px solid #d6d7da" }}>
+        <Section style={{ width: "100%" }}>
           <Container
             className="email-header"
             style={{
@@ -102,7 +108,7 @@ export const VerificationCode: TemplateComponent<{
             width: "100%",
             maxWidth: 1180,
             margin: "0 auto",
-            padding: "32px 40px 40px",
+            padding: "6px 40px 40px",
           }}
         >
           <Heading
@@ -132,7 +138,7 @@ export const VerificationCode: TemplateComponent<{
                 </td>
               </tr>
               <tr>
-                <td style={{ paddingTop: 24 }}>
+                <td style={{ paddingTop: 22 }}>
                   <Text
                     style={{
                       margin: 0,
