@@ -6,12 +6,22 @@ describe("verification-code template", () => {
   test("defaults to English", async () => {
     const html = await render(VerificationCode, { code: "123456" });
     expect(html).toContain('lang="en"');
-    expect(html).toContain("Your 2pm verification code");
+    expect(html).toContain("// verify your email");
     expect(html).toContain("123456");
     expect(html).toContain(
       "Expires in 10 minutes. Never requested it? Ignore this.",
     );
-    expect(getSubject("verification-code")).toBe("Your 2pm verification code");
+    expect(html).toContain('src="https://infra.2pm.io/static/logo.png"');
+    expect(html).toContain('alt="2pm"');
+    expect(html).toContain('width="51"');
+    expect(html).toContain('height="16"');
+    expect(html).not.toContain("<style");
+    expect(html).not.toContain("<svg");
+    expect(html).toContain('aria-label="Verification code 123456"');
+    expect(html).toContain("border:1px solid #d3d5d8");
+    expect(html).toContain("border-bottom:1px solid #d6d7da");
+    expect(html.match(/padding-top:24px/g)).toHaveLength(2);
+    expect(getSubject("verification-code")).toBe("Verify Your Email");
   });
 
   test("renders the Thai subject and body", async () => {
@@ -20,11 +30,11 @@ describe("verification-code template", () => {
       locale: "th",
     });
     expect(html).toContain('lang="th"');
-    expect(html).toContain("รหัสยืนยัน 2pm ของคุณ");
+    expect(html).toContain("// ยืนยันอีเมลของคุณ");
     expect(html).toContain("123456");
     expect(html).toContain(
       "รหัสจะหมดอายุใน 10 นาที หากคุณไม่ได้ขอรหัสนี้ โปรดเพิกเฉยต่ออีเมลนี้",
     );
-    expect(getSubject("verification-code", "th")).toBe("รหัสยืนยัน 2pm ของคุณ");
+    expect(getSubject("verification-code", "th")).toBe("ยืนยันอีเมลของคุณ");
   });
 });
