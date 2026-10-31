@@ -18,6 +18,7 @@ describe("verification-code template", () => {
     expect(html).not.toContain("<style");
     expect(html).not.toContain("<svg");
     expect(html).toContain('aria-label="Verification code 123456"');
+    expect(html).toContain(">1</span><span");
     expect(html).toContain("border:1px solid #d3d5d8");
     expect(html).toContain("border-bottom:1px solid #d6d7da");
     expect(html.match(/padding-top:24px/g)).toHaveLength(2);

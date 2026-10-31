@@ -7,7 +7,7 @@ import {
   Section,
   Text,
 } from "@react-email/components";
-import { Fragment, type ComponentType } from "react";
+import type { ComponentType } from "react";
 import { defaultLocale, type Locale, messages } from "../messages/index.js";
 
 // The preview server discovers templates by default export and seeds the
@@ -32,47 +32,36 @@ const Logo = () => (
 );
 
 const OtpCode = ({ code }: { code: string }) => (
-  <table
-    role="presentation"
+  <div
     aria-label={`Verification code ${code}`}
-    cellPadding={0}
-    cellSpacing={0}
-    style={{ borderCollapse: "separate", borderSpacing: 0 }}
+    style={{ fontSize: 0, lineHeight: 0, whiteSpace: "nowrap" }}
   >
-    <tbody>
-      <tr>
-        {code.split("").map((digit, index) => (
-          <Fragment key={index}>
-            <td
-              style={{
-                boxSizing: "border-box",
-                width: 30,
-                height: 36,
-                padding: 0,
-                background: "#ffffff",
-                border: "1px solid #d3d5d8",
-                borderColor: "#d3d5d8",
-                borderRadius: 4,
-                color: "#393c41",
-                fontFamily: monoFontFamily,
-                fontSize: 16,
-                lineHeight: "34px",
-                textAlign: "center",
-                verticalAlign: "middle",
-              }}
-            >
-              {digit}
-            </td>
-            {index < code.length - 1 && (
-              <td style={{ width: 6, fontSize: 1, lineHeight: "1px" }}>
-                &nbsp;
-              </td>
-            )}
-          </Fragment>
-        ))}
-      </tr>
-    </tbody>
-  </table>
+    {code.split("").map((digit, index) => (
+      <span
+        key={index}
+        style={{
+          display: "inline-block",
+          boxSizing: "border-box",
+          width: 30,
+          height: 36,
+          marginRight: index < code.length - 1 ? 6 : 0,
+          padding: 0,
+          background: "#ffffff",
+          border: "1px solid #d3d5d8",
+          borderColor: "#d3d5d8",
+          borderRadius: 4,
+          color: "#393c41",
+          fontFamily: monoFontFamily,
+          fontSize: 16,
+          lineHeight: "34px",
+          textAlign: "center",
+          verticalAlign: "middle",
+        }}
+      >
+        {digit}
+      </span>
+    ))}
+  </div>
 );
 
 export const VerificationCode: TemplateComponent<{
