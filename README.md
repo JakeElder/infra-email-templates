@@ -23,4 +23,4 @@ catalog image or deployment is produced. The prerelease package version is not
 committed and no git tag is created. CI on `main`: verify -> `svu` stable
 version -> parallel npm latest + catalog image -> release commit/tag/chart
 bump. Docker builds of consumers fetch the package with a read-scoped token
-(BuildKit secret, `NPM_READ_TOKEN`).
+(BuildKit secret, `NPM_GITEA_READ_TOKEN`).
