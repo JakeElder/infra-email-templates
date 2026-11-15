@@ -10,12 +10,14 @@
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "publishConfig": {
     "registry": "http://10.10.0.31:3000/api/packages/infra/npm/"
   },
   "scripts": {
-    "emails": "email dev --dir src/templates",
+    "emails": "email dev --dir src/templates --port 3030",
     "build": "tsc -p tsconfig.build.json",
     "test": "bun test",
     "typecheck": "tsc --noEmit",

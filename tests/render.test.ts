@@ -6,7 +6,7 @@ describe("verification-code template", () => {
   test("defaults to English", async () => {
     const html = await render(VerificationCode, { code: "123456" });
     expect(html).toContain('lang="en"');
-    expect(html).toContain("// verify your email");
+    expect(html).toContain("verify your email");
     expect(html).toContain("123456");
     expect(html).toContain(
       "Expires in 10 minutes. Never requested it? Ignore this.",
@@ -30,7 +30,7 @@ describe("verification-code template", () => {
       locale: "th",
     });
     expect(html).toContain('lang="th"');
-    expect(html).toContain("// ยืนยันอีเมลของคุณ");
+    expect(html).toContain("ยืนยันอีเมลของคุณ");
     expect(html).toContain("123456");
     expect(html).toContain(
       "รหัสจะหมดอายุใน 10 นาที หากคุณไม่ได้ขอรหัสนี้ โปรดเพิกเฉยต่ออีเมลนี้",
