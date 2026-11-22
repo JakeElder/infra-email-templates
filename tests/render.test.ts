@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { VerificationCode } from "../src/templates/verification-code";
+import { ChaisotVerificationCode } from "../src/templates/chaisot-verification-code";
 import { getSubject, render } from "../src";
 
 describe("verification-code template", () => {
@@ -36,5 +37,16 @@ describe("verification-code template", () => {
       "รหัสจะหมดอายุใน 10 นาที หากคุณไม่ได้ขอรหัสนี้ โปรดเพิกเฉยต่ออีเมลนี้",
     );
     expect(getSubject("verification-code", "th")).toBe("ยืนยันอีเมลของคุณ");
+  });
+});
+
+describe("chaisot-verification-code template", () => {
+  test("renders only the bordered verification digits", async () => {
+    const html = await render(ChaisotVerificationCode, { code: "123456" });
+    expect(html).toContain(">1</span><!-- --><span");
+    expect(html).toContain(">6</span>");
+    expect(html).toContain("border:1px solid #d3d5d8");
+    expect(html).not.toContain("<img");
+    expect(html).not.toContain("Expires in 10 minutes");
   });
 });

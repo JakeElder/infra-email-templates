@@ -1,6 +1,9 @@
 import type { Messages } from "./types.js";
 
 export const en: Messages = {
+  "chaisot-verification-code": {
+    subject: "Verify Your Email",
+  },
   "verification-code": {
     subject: "Verify Your Email",
     heading: "verify your email",

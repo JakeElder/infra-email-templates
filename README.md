@@ -1,6 +1,6 @@
 # infra-email-templates
 
-react-email templates for 2pm apps, published to the gitea npm registry as
+react-email templates for first-party apps, published to the Gitea npm registry as
 `@infra/email-templates`. Consumers render at request time and POST the html
 to infra-mail-producer (ADR 0015 layers 1 and 6); the mailer never renders.
 
