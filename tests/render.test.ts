@@ -41,12 +41,20 @@ describe("verification-code template", () => {
 });
 
 describe("chaisot-verification-code template", () => {
-  test("renders only the bordered verification digits", async () => {
+  test("renders the Chaisot symbols and counter-styled digits", async () => {
     const html = await render(ChaisotVerificationCode, { code: "123456" });
+    expect(html).toContain("verify your email");
     expect(html).toContain(">1</span><!-- --><span");
     expect(html).toContain(">6</span>");
-    expect(html).toContain("border:1px solid #d3d5d8");
-    expect(html).not.toContain("<img");
+    expect(html).toContain(
+      'src="https://infra.chaisot.com/static/chaisot/email-symbol.png"',
+    );
+    expect(html).toContain(
+      'src="https://infra.chaisot.com/static/chaisot/email-signature.png"',
+    );
+    expect(html).toContain('alt="Chaisot"');
     expect(html).not.toContain("Expires in 10 minutes");
+    expect(html).not.toContain("<style");
+    expect(html).not.toContain("<svg");
   });
 });
