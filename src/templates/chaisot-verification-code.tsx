@@ -76,8 +76,9 @@ export const ChaisotVerificationCode: TemplateComponent<{
   locale?: string;
 }> = ({ code, locale = defaultLocale }) => {
   const copy = getChaisotMessages(locale);
+  // "mars" is not a valid BCP 47 primary subtag; "x-mars" keeps lang valid.
   return (
-    <Html lang={locale}>
+    <Html lang={locale === "mars" ? "x-mars" : locale}>
       <Body
         style={{
           margin: 0,

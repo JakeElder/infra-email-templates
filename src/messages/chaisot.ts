@@ -3,306 +3,147 @@ export type ChaisotMessages = {
   heading: string;
 };
 
+// Keys are BCP 47 locale tags; "mars" is the martian locale tag.
 export const chaisotMessages: Record<string, ChaisotMessages> = {
-  ad: {
-    subject: "Verifica el teu correu electrònic",
-    heading: "verifica el teu correu electrònic",
+  am: {
+    subject: "የኢሜይል አድራሻዎን ያረጋግጡ",
+    heading: "የኢሜይል አድራሻዎን ያረጋግጡ",
   },
-  ae: {
+  ar: {
     subject: "تحقق من بريدك الإلكتروني",
     heading: "تحقق من بريدك الإلكتروني",
   },
-  af: {
-    subject: "ایمیل خود را تأیید کنید",
-    heading: "ایمیل خود را تأیید کنید",
+  "ar-BH": {
+    subject: "تحقق من بريدك الإلكتروني",
+    heading: "تحقق من بريدك الإلكتروني",
   },
-  ag: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  "ar-EG": {
+    subject: "تحقق من بريدك الإلكتروني",
+    heading: "تحقق من بريدك الإلكتروني",
   },
-  al: {
-    subject: "Verifikoni adresën tuaj të emailit",
-    heading: "verifikoni adresën tuaj të emailit",
-  },
-  am: {
-    subject: "Հաստատեք ձեր էլ. փոստի հասցեն",
-    heading: "հաստատեք ձեր էլ. փոստի հասցեն",
-  },
-  ao: {
-    subject: "Verifique o seu e-mail",
-    heading: "verifique o seu e-mail",
-  },
-  ar: {
-    subject: "Verificá tu email",
-    heading: "verificá tu email",
-  },
-  at: {
-    subject: "E-Mail-Adresse bestätigen",
-    heading: "E-Mail-Adresse bestätigen",
-  },
-  au: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  "ar-MA": {
+    subject: "تحقق من بريدك الإلكتروني",
+    heading: "تحقق من بريدك الإلكتروني",
   },
   az: {
     subject: "E-poçt ünvanınızı təsdiqləyin",
     heading: "e-poçt ünvanınızı təsdiqləyin",
   },
-  ba: {
-    subject: "Potvrdite svoju email adresu",
-    heading: "potvrdite svoju email adresu",
-  },
-  bb: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  bd: {
-    subject: "আপনার ইমেল ঠিকানা যাচাই করুন",
-    heading: "আপনার ইমেল ঠিকানা যাচাই করুন",
-  },
   be: {
-    subject: "Bevestig je e-mailadres",
-    heading: "bevestig je e-mailadres",
-  },
-  bf: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
+    subject: "Пацвердзіце ваш адрас электроннай пошты",
+    heading: "пацвердзіце ваш адрас электроннай пошты",
   },
   bg: {
     subject: "Потвърдете своя имейл адрес",
     heading: "потвърдете своя имейл адрес",
   },
-  bh: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
   bi: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  bj: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
+    subject: "Verifae adres blong emel blong yu",
+    heading: "verifae adres blong emel blong yu",
   },
   bn: {
-    subject: "Sahkan e-mel anda",
-    heading: "sahkan e-mel anda",
-  },
-  bo: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  br: {
-    subject: "Verifique seu e-mail",
-    heading: "verifique seu e-mail",
+    subject: "আপনার ইমেল ঠিকানা যাচাই করুন",
+    heading: "আপনার ইমেল ঠিকানা যাচাই করুন",
   },
   bs: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  bt: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  bw: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  by: {
-    subject: "Пацвердзіце ваш адрас электроннай пошты",
-    heading: "пацвердзіце ваш адрас электроннай пошты",
-  },
-  bz: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+    subject: "Potvrdite svoju email adresu",
+    heading: "potvrdite svoju email adresu",
   },
   ca: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+    subject: "Verifica el teu correu electrònic",
+    heading: "verifica el teu correu electrònic",
   },
-  cd: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  cf: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  cg: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  ch: {
-    subject: "E-Mail-Adresse bestätigen",
-    heading: "E-Mail-Adresse bestätigen",
-  },
-  ci: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  cl: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  cm: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  cn: {
-    subject: "验证您的电子邮箱",
-    heading: "验证您的电子邮箱",
-  },
-  co: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  cr: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  cu: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  cv: {
-    subject: "Verifique o seu e-mail",
-    heading: "verifique o seu e-mail",
-  },
-  cy: {
-    subject: "Επαληθεύστε τη διεύθυνση email σας",
-    heading: "επαληθεύστε τη διεύθυνση email σας",
-  },
-  cz: {
+  cs: {
     subject: "Ověřte svou e-mailovou adresu",
     heading: "ověřte svou e-mailovou adresu",
+  },
+  da: {
+    subject: "Bekræft din e-mailadresse",
+    heading: "bekræft din e-mailadresse",
   },
   de: {
     subject: "E-Mail-Adresse bestätigen",
     heading: "E-Mail-Adresse bestätigen",
   },
-  dj: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
+  "de-AT": {
+    subject: "E-Mail-Adresse bestätigen",
+    heading: "E-Mail-Adresse bestätigen",
   },
-  dk: {
-    subject: "Bekræft din e-mailadresse",
-    heading: "bekræft din e-mailadresse",
+  "de-CH": {
+    subject: "E-Mail-Adresse bestätigen",
+    heading: "E-Mail-Adresse bestätigen",
   },
-  dm: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  "de-LI": {
+    subject: "E-Mail-Adresse bestätigen",
+    heading: "E-Mail-Adresse bestätigen",
   },
-  do: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
+  el: {
+    subject: "Επαληθεύστε τη διεύθυνση email σας",
+    heading: "επαληθεύστε τη διεύθυνση email σας",
   },
-  dz: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  ec: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  ee: {
-    subject: "Kinnita oma e-posti aadress",
-    heading: "kinnita oma e-posti aadress",
-  },
-  eg: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
+  "el-CY": {
+    subject: "Επαληθεύστε τη διεύθυνση email σας",
+    heading: "επαληθεύστε τη διεύθυνση email σας",
   },
   en: {
     subject: "Verify Your Email",
     heading: "verify your email",
   },
-  er: {
-    subject: "ኢመይልካ ኣረጋግጽ",
-    heading: "ኢመይልካ ኣረጋግጽ",
-  },
   es: {
     subject: "Verifica tu correo electrónico",
     heading: "verifica tu correo electrónico",
   },
-  et: {
-    subject: "የኢሜይል አድራሻዎን ያረጋግጡ",
-    heading: "የኢሜይል አድራሻዎን ያረጋግጡ",
+  "es-AR": {
+    subject: "Verificá tu email",
+    heading: "verificá tu email",
   },
-  eu: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  "es-EC": {
+    subject: "Verifica tu correo electrónico",
+    heading: "verifica tu correo electrónico",
+  },
+  "es-MX": {
+    subject: "Verifica tu correo electrónico",
+    heading: "verifica tu correo electrónico",
+  },
+  et: {
+    subject: "Kinnita oma e-posti aadress",
+    heading: "kinnita oma e-posti aadress",
+  },
+  fa: {
+    subject: "ایمیل خود را تأیید کنید",
+    heading: "ایمیل خود را تأیید کنید",
   },
   fi: {
     subject: "Vahvista sähköpostiosoitteesi",
     heading: "vahvista sähköpostiosoitteesi",
   },
-  fj: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  fm: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  fil: {
+    subject: "I-verify ang iyong email",
+    heading: "i-verify ang iyong email",
   },
   fr: {
     subject: "Vérifiez votre adresse e-mail",
     heading: "vérifiez votre adresse e-mail",
   },
-  ga: {
+  "fr-BF": {
     subject: "Vérifiez votre adresse e-mail",
     heading: "vérifiez votre adresse e-mail",
   },
-  gb: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  "gb-eng": {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  gd: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  ge: {
-    subject: "დაადასტურეთ თქვენი ელფოსტის მისამართი",
-    heading: "დაადასტურეთ თქვენი ელფოსტის მისამართი",
-  },
-  gh: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  gm: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  gn: {
+  "fr-ML": {
     subject: "Vérifiez votre adresse e-mail",
     heading: "vérifiez votre adresse e-mail",
   },
-  gq: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
+  "fr-SN": {
+    subject: "Vérifiez votre adresse e-mail",
+    heading: "vérifiez votre adresse e-mail",
   },
-  gr: {
-    subject: "Επαληθεύστε τη διεύθυνση email σας",
-    heading: "επαληθεύστε τη διεύθυνση email σας",
+  he: {
+    subject: "אימות כתובת האימייל",
+    heading: "אימות כתובת האימייל",
   },
-  gt: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  gw: {
-    subject: "Verifique o seu e-mail",
-    heading: "verifique o seu e-mail",
-  },
-  gy: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  hn: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
+  hi: {
+    subject: "अपना ईमेल सत्यापित करें",
+    heading: "अपना ईमेल सत्यापित करें",
   },
   hr: {
     subject: "Potvrdite svoju email adresu",
@@ -316,29 +157,13 @@ export const chaisotMessages: Record<string, ChaisotMessages> = {
     subject: "Erősítse meg az e-mail-címét",
     heading: "erősítse meg az e-mail-címét",
   },
+  hy: {
+    subject: "Հաստատեք ձեր էլ. փոստի հասցեն",
+    heading: "հաստատեք ձեր էլ. փոստի հասցեն",
+  },
   id: {
     subject: "Verifikasi email Anda",
     heading: "verifikasi email Anda",
-  },
-  ie: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  il: {
-    subject: "אימות כתובת האימייל",
-    heading: "אימות כתובת האימייל",
-  },
-  in: {
-    subject: "अपना ईमेल सत्यापित करें",
-    heading: "अपना ईमेल सत्यापित करें",
-  },
-  iq: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  ir: {
-    subject: "ایمیل خود را تأیید کنید",
-    heading: "ایمیل خود را تأیید کنید",
   },
   is: {
     subject: "Staðfestu netfangið þitt",
@@ -348,195 +173,99 @@ export const chaisotMessages: Record<string, ChaisotMessages> = {
     subject: "Verifica il tuo indirizzo email",
     heading: "verifica il tuo indirizzo email",
   },
-  jm: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  "it-SM": {
+    subject: "Verifica il tuo indirizzo email",
+    heading: "verifica il tuo indirizzo email",
   },
-  jo: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  jp: {
+  ja: {
     subject: "メールアドレスを確認してください",
     heading: "メールアドレスを確認してください",
   },
-  ke: {
-    subject: "Thibitisha barua pepe yako",
-    heading: "thibitisha barua pepe yako",
+  ka: {
+    subject: "დაადასტურეთ თქვენი ელფოსტის მისამართი",
+    heading: "დაადასტურეთ თქვენი ელფოსტის მისამართი",
   },
-  kg: {
-    subject: "Электрондук почтаңызды ырастаңыз",
-    heading: "электрондук почтаңызды ырастаңыз",
-  },
-  kh: {
-    subject: "ផ្ទៀងផ្ទាត់អ៊ីមែលរបស់អ្នក",
-    heading: "ផ្ទៀងផ្ទាត់អ៊ីមែលរបស់អ្នក",
-  },
-  ki: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  km: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  kn: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  kp: {
-    subject: "전자우편 주소를 확인해 주십시오",
-    heading: "전자우편 주소를 확인해 주십시오",
-  },
-  kr: {
-    subject: "이메일 주소를 확인해 주세요",
-    heading: "이메일 주소를 확인해 주세요",
-  },
-  kw: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  kz: {
+  kk: {
     subject: "Электрондық поштаңызды растаңыз",
     heading: "электрондық поштаңызды растаңыз",
   },
-  la: {
-    subject: "ຢືນຢັນອີເມວຂອງທ່ານ",
-    heading: "ຢືນຢັນອີເມວຂອງທ່ານ",
+  km: {
+    subject: "ផ្ទៀងផ្ទាត់អ៊ីមែលរបស់អ្នក",
+    heading: "ផ្ទៀងផ្ទាត់អ៊ីមែលរបស់អ្នក",
+  },
+  ko: {
+    subject: "이메일 주소를 확인해 주세요",
+    heading: "이메일 주소를 확인해 주세요",
+  },
+  "ko-KP": {
+    subject: "전자우편 주소를 확인해 주십시오",
+    heading: "전자우편 주소를 확인해 주십시오",
+  },
+  ky: {
+    subject: "Электрондук почтаңызды ырастаңыз",
+    heading: "электрондук почтаңызды ырастаңыз",
   },
   lb: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
+    subject: "E-Mail-Adress bestätegen",
+    heading: "E-Mail-Adress bestätegen",
   },
-  lc: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  li: {
-    subject: "E-Mail-Adresse bestätigen",
-    heading: "E-Mail-Adresse bestätigen",
-  },
-  lk: {
-    subject: "ඔබගේ ඊමේල් ලිපිනය සත්‍යාපනය කරන්න",
-    heading: "ඔබගේ ඊමේල් ලිපිනය සත්‍යාපනය කරන්න",
-  },
-  lr: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  ls: {
-    subject: "Netefatsa aterese ya imeile ya hao",
-    heading: "netefatsa aterese ya imeile ya hao",
+  lo: {
+    subject: "ຢືນຢັນອີເມວຂອງທ່ານ",
+    heading: "ຢືນຢັນອີເມວຂອງທ່ານ",
   },
   lt: {
     subject: "Patvirtinkite savo el. pašto adresą",
     heading: "patvirtinkite savo el. pašto adresą",
   },
-  lu: {
-    subject: "E-Mail-Adress bestätegen",
-    heading: "E-Mail-Adress bestätegen",
-  },
   lv: {
     subject: "Apstipriniet savu e-pasta adresi",
     heading: "apstipriniet savu e-pasta adresi",
-  },
-  ly: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  ma: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
   },
   mars: {
     subject: "Verify Your Earth Contact Address",
     heading: "verify your earth contact address",
   },
-  mc: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  md: {
-    subject: "Verificați adresa de e-mail",
-    heading: "verificați adresa de e-mail",
-  },
-  me: {
-    subject: "Potvrdite svoju email adresu",
-    heading: "potvrdite svoju email adresu",
-  },
   mg: {
     subject: "Hamarino ny adiresy mailakao",
     heading: "hamarino ny adiresy mailakao",
-  },
-  mh: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
   },
   mk: {
     subject: "Потврдете ја вашата адреса за е-пошта",
     heading: "потврдете ја вашата адреса за е-пошта",
   },
-  ml: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  mm: {
-    subject: "သင့်အီးမေးလ်ကို အတည်ပြုပါ",
-    heading: "သင့်အီးမေးလ်ကို အတည်ပြုပါ",
-  },
   mn: {
     subject: "И-мэйл хаягаа баталгаажуулна уу",
     heading: "и-мэйл хаягаа баталгаажуулна уу",
   },
-  mr: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
+  ms: {
+    subject: "Sahkan e-mel anda",
+    heading: "sahkan e-mel anda",
+  },
+  "ms-BN": {
+    subject: "Sahkan e-mel anda",
+    heading: "sahkan e-mel anda",
   },
   mt: {
     subject: "Ivverifika l-indirizz tal-email tiegħek",
     heading: "ivverifika l-indirizz tal-email tiegħek",
   },
-  mu: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  mv: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  mw: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  mx: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
   my: {
-    subject: "Sahkan e-mel anda",
-    heading: "sahkan e-mel anda",
-  },
-  mz: {
-    subject: "Verifique o seu e-mail",
-    heading: "verifique o seu e-mail",
-  },
-  na: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+    subject: "သင့်အီးမေးလ်ကို အတည်ပြုပါ",
+    heading: "သင့်အီးမေးလ်ကို အတည်ပြုပါ",
   },
   ne: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
-  },
-  ng: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  ni: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
+    subject: "आफ्नो इमेल ठेगाना प्रमाणित गर्नुहोस्",
+    heading: "आफ्नो इमेल ठेगाना प्रमाणित गर्नुहोस्",
   },
   nl: {
+    subject: "Verifieer je e-mailadres",
+    heading: "verifieer je e-mailadres",
+  },
+  "nl-BE": {
+    subject: "Bevestig je e-mailadres",
+    heading: "bevestig je e-mailadres",
+  },
+  "nl-SR": {
     subject: "Verifieer je e-mailadres",
     heading: "verifieer je e-mailadres",
   },
@@ -544,271 +273,149 @@ export const chaisotMessages: Record<string, ChaisotMessages> = {
     subject: "Bekreft e-postadressen din",
     heading: "bekreft e-postadressen din",
   },
-  np: {
-    subject: "आफ्नो इमेल ठेगाना प्रमाणित गर्नुहोस्",
-    heading: "आफ्नो इमेल ठेगाना प्रमाणित गर्नुहोस्",
-  },
-  nr: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  nz: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  om: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  pa: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  pe: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  pg: {
-    subject: "Verifai imel adres bilong yu",
-    heading: "verifai imel adres bilong yu",
-  },
-  ph: {
-    subject: "I-verify ang iyong email",
-    heading: "i-verify ang iyong email",
-  },
-  pk: {
-    subject: "اپنے ای میل کی تصدیق کریں",
-    heading: "اپنے ای میل کی تصدیق کریں",
-  },
   pl: {
     subject: "Zweryfikuj swój adres e-mail",
     heading: "zweryfikuj swój adres e-mail",
   },
-  pr: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
   ps: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
+    subject: "ایمیل خود را تأیید کنید",
+    heading: "ایمیل خود را تأیید کنید",
   },
   pt: {
+    subject: "Verifique seu e-mail",
+    heading: "verifique seu e-mail",
+  },
+  "pt-GW": {
     subject: "Verifique o seu e-mail",
     heading: "verifique o seu e-mail",
   },
-  pw: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  "pt-PT": {
+    subject: "Verifique o seu e-mail",
+    heading: "verifique o seu e-mail",
   },
-  py: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  qa: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
+  "pt-ST": {
+    subject: "Verifique o seu e-mail",
+    heading: "verifique o seu e-mail",
   },
   ro: {
     subject: "Verificați adresa de e-mail",
     heading: "verificați adresa de e-mail",
   },
-  rs: {
-    subject: "Потврдите своју адресу е-поште",
-    heading: "потврдите своју адресу е-поште",
-  },
   ru: {
     subject: "Подтвердите адрес электронной почты",
     heading: "подтвердите адрес электронной почты",
   },
-  rw: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  sa: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  sb: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  sc: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  sd: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  se: {
-    subject: "Bekräfta din e-postadress",
-    heading: "bekräfta din e-postadress",
-  },
-  sg: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
   si: {
-    subject: "Potrdite svoj e-poštni naslov",
-    heading: "potrdite svoj e-poštni naslov",
+    subject: "ඔබගේ ඊමේල් ලිපිනය සත්‍යාපනය කරන්න",
+    heading: "ඔබගේ ඊමේල් ලිපිනය සත්‍යාපනය කරන්න",
   },
   sk: {
     subject: "Overte svoju e-mailovú adresu",
     heading: "overte svoju e-mailovú adresu",
   },
   sl: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+    subject: "Potrdite svoj e-poštni naslov",
+    heading: "potrdite svoj e-poštni naslov",
   },
   sm: {
-    subject: "Verifica il tuo indirizzo email",
-    heading: "verifica il tuo indirizzo email",
-  },
-  sn: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
+    subject: "Fa'amaonia lau tuatusi imeile",
+    heading: "fa'amaonia lau tuatusi imeile",
   },
   so: {
     subject: "Xaqiiji emailkaaga",
     heading: "xaqiiji emailkaaga",
   },
+  sq: {
+    subject: "Verifikoni adresën tuaj të emailit",
+    heading: "verifikoni adresën tuaj të emailit",
+  },
+  "sq-XK": {
+    subject: "Verifikoni adresën tuaj të emailit",
+    heading: "verifikoni adresën tuaj të emailit",
+  },
   sr: {
-    subject: "Verifieer je e-mailadres",
-    heading: "verifieer je e-mailadres",
+    subject: "Потврдите своју адресу е-поште",
+    heading: "потврдите своју адресу е-поште",
+  },
+  "sr-ME": {
+    subject: "Potvrdite svoju email adresu",
+    heading: "potvrdite svoju email adresu",
   },
   ss: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  st: {
-    subject: "Verifique o seu e-mail",
-    heading: "verifique o seu e-mail",
-  },
-  sv: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  sy: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  sz: {
     subject: "Qinisekisa i-imeyili yakho",
     heading: "qinisekisa i-imeyili yakho",
   },
-  td: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
+  st: {
+    subject: "Netefatsa aterese ya imeile ya hao",
+    heading: "netefatsa aterese ya imeile ya hao",
+  },
+  sv: {
+    subject: "Bekräfta din e-postadress",
+    heading: "bekräfta din e-postadress",
+  },
+  sw: {
+    subject: "Thibitisha barua pepe yako",
+    heading: "thibitisha barua pepe yako",
+  },
+  "sw-KE": {
+    subject: "Thibitisha barua pepe yako",
+    heading: "thibitisha barua pepe yako",
   },
   tg: {
-    subject: "Vérifiez votre adresse e-mail",
-    heading: "vérifiez votre adresse e-mail",
+    subject: "Почтаи электронии худро тасдиқ кунед",
+    heading: "почтаи электронии худро тасдиқ кунед",
   },
   th: {
     subject: "ยืนยันอีเมลของคุณ",
     heading: "ยืนยันอีเมลของคุณ",
   },
-  tj: {
-    subject: "Почтаи электронии худро тасдиқ кунед",
-    heading: "почтаи электронии худро тасдиқ кунед",
+  ti: {
+    subject: "ኢመይልካ ኣረጋግጽ",
+    heading: "ኢመይልካ ኣረጋግጽ",
   },
-  tl: {
-    subject: "Verifique o seu e-mail",
-    heading: "verifique o seu e-mail",
-  },
-  tm: {
+  tk: {
     subject: "E-poçta salgyňyzy tassyklaň",
     heading: "e-poçta salgyňyzy tassyklaň",
-  },
-  tn: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
   },
   to: {
     subject: "Fakapapau'i ho'o tu'asila imeili",
     heading: "fakapapau'i ho'o tu'asila imeili",
   },
+  tpi: {
+    subject: "Verifai imel adres bilong yu",
+    heading: "verifai imel adres bilong yu",
+  },
   tr: {
     subject: "E-posta adresinizi doğrulayın",
     heading: "e-posta adresinizi doğrulayın",
   },
-  tt: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  tv: {
+  tvl: {
     subject: "Faamaonia lau tuasala imeli",
     heading: "faamaonia lau tuasala imeli",
   },
-  tz: {
-    subject: "Thibitisha barua pepe yako",
-    heading: "thibitisha barua pepe yako",
-  },
-  ua: {
+  uk: {
     subject: "Підтвердьте адресу електронної пошти",
     heading: "підтвердьте адресу електронної пошти",
   },
-  ug: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  us: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  uy: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
+  ur: {
+    subject: "اپنے ای میل کی تصدیق کریں",
+    heading: "اپنے ای میل کی تصدیق کریں",
   },
   uz: {
     subject: "Email manzilingizni tasdiqlang",
     heading: "email manzilingizni tasdiqlang",
   },
-  va: {
-    subject: "Verifica il tuo indirizzo email",
-    heading: "verifica il tuo indirizzo email",
-  },
-  vc: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  ve: {
-    subject: "Verifica tu correo electrónico",
-    heading: "verifica tu correo electrónico",
-  },
-  vn: {
+  vi: {
     subject: "Xác minh địa chỉ email của bạn",
     heading: "xác minh địa chỉ email của bạn",
   },
-  vu: {
-    subject: "Verifae adres blong emel blong yu",
-    heading: "verifae adres blong emel blong yu",
-  },
-  ws: {
-    subject: "Fa'amaonia lau tuatusi imeile",
-    heading: "fa'amaonia lau tuatusi imeile",
-  },
-  xk: {
-    subject: "Verifikoni adresën tuaj të emailit",
-    heading: "verifikoni adresën tuaj të emailit",
-  },
-  ye: {
-    subject: "تحقق من بريدك الإلكتروني",
-    heading: "تحقق من بريدك الإلكتروني",
-  },
-  za: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  zm: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
-  },
-  zw: {
-    subject: "Verify Your Email",
-    heading: "verify your email",
+  zh: {
+    subject: "验证您的电子邮箱",
+    heading: "验证您的电子邮箱",
   },
 };
 
-export const getChaisotMessages = (locale: string): ChaisotMessages =>
-  chaisotMessages[locale] ?? chaisotMessages.en;
+export const getChaisotMessages = (locale: string): ChaisotMessages => {
+  const base = locale.split("-")[0];
+  return chaisotMessages[locale] ?? chaisotMessages[base] ?? chaisotMessages.en;
+};

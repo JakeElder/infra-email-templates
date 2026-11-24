@@ -57,4 +57,64 @@ describe("chaisot-verification-code template", () => {
     expect(html).not.toContain("<style");
     expect(html).not.toContain("<svg");
   });
+
+  test("resolves a variant tag to its exact catalog entry", async () => {
+    const html = await render(ChaisotVerificationCode, {
+      code: "123456",
+      locale: "es-AR",
+    });
+    expect(html).toContain('lang="es-AR"');
+    expect(html).toContain("verificá tu email");
+    expect(getSubject("chaisot-verification-code", "es-AR")).toBe(
+      "Verificá tu email",
+    );
+  });
+
+  test("falls back to the base language for unknown variants", async () => {
+    const html = await render(ChaisotVerificationCode, {
+      code: "123456",
+      locale: "pt-BR",
+    });
+    expect(html).toContain('lang="pt-BR"');
+    expect(html).toContain("verifique seu e-mail");
+    expect(getSubject("chaisot-verification-code", "pt-BR")).toBe(
+      "Verifique seu e-mail",
+    );
+  });
+
+  test("falls back to English for languages without catalog entries", async () => {
+    const html = await render(ChaisotVerificationCode, {
+      code: "123456",
+      locale: "zu-ZA",
+    });
+    expect(html).toContain('lang="zu-ZA"');
+    expect(html).toContain("verify your email");
+    expect(getSubject("chaisot-verification-code", "zu-ZA")).toBe(
+      "Verify Your Email",
+    );
+  });
+
+  test("resolves the Arabic base tag to Arabic content", async () => {
+    const html = await render(ChaisotVerificationCode, {
+      code: "123456",
+      locale: "ar",
+    });
+    expect(html).toContain('lang="ar"');
+    expect(html).toContain("تحقق من بريدك الإلكتروني");
+    expect(getSubject("chaisot-verification-code", "ar")).toBe(
+      "تحقق من بريدك الإلكتروني",
+    );
+  });
+
+  test("renders the Martian locale with a private-use lang tag", async () => {
+    const html = await render(ChaisotVerificationCode, {
+      code: "123456",
+      locale: "mars",
+    });
+    expect(html).toContain('lang="x-mars"');
+    expect(html).toContain("verify your earth contact address");
+    expect(getSubject("chaisot-verification-code", "mars")).toBe(
+      "Verify Your Earth Contact Address",
+    );
+  });
 });
