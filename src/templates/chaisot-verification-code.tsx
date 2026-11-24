@@ -28,6 +28,7 @@ const Signature = () => (
   <Img
     src="https://infra.chaisot.com/static/chaisot/email-signature.png"
     height={16}
+    width={47.2}
     alt="Chaisot"
     style={{ display: "block", border: 0, margin: "0 auto" }}
   />
