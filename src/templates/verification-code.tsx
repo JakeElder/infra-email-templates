@@ -2,13 +2,14 @@ import {
   Body,
   Container,
   Heading,
+  Hr,
   Html,
   Img,
   Section,
   Text,
 } from "@react-email/components";
 import type { ComponentType } from "react";
-import { defaultLocale, type Locale, messages } from "../messages/index.js";
+import { defaultLocale, getMessages } from "../messages/index.js";
 
 // The preview server discovers templates by default export and seeds the
 // preview form from PreviewProps hung on the component.
@@ -18,9 +19,6 @@ type TemplateComponent<P> = ComponentType<P> & { PreviewProps?: P };
 // so this is what most recipients see by construction.
 const fontFamily =
   "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, Sarabun, sans-serif";
-const monoFontFamily =
-  "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace";
-
 const Logo = () => (
   <Img
     src="https://infra.2pm.io/static/logo.png"
@@ -44,16 +42,14 @@ const OtpCode = ({ code }: { code: string }) => {
         "box-sizing:border-box",
         "width:30px",
         "height:36px",
-        `margin-right:${index < code.length - 1 ? "6px" : "0"}`,
-        "padding:0",
-        "background:#ffffff",
-        "border:1px solid #d3d5d8",
-        "border-color:#d3d5d8",
-        "border-radius:4px",
+        `margin-right:${index < code.length - 1 ? "2px" : "0"}`,
+        "padding:4px 0",
+        "background:#eff0f1",
+        "border-radius:2px",
         "color:#393c41",
-        `font-family:${monoFontFamily}`,
+        `font-family:${fontFamily}`,
         "font-size:16px",
-        "line-height:34px",
+        "line-height:28px",
         "text-align:center",
         "vertical-align:middle",
       ].join(";");
@@ -72,9 +68,9 @@ const OtpCode = ({ code }: { code: string }) => {
 
 export const VerificationCode: TemplateComponent<{
   code: string;
-  locale?: Locale;
+  locale?: string;
 }> = ({ code, locale = defaultLocale }) => {
-  const copy = messages[locale]["verification-code"];
+  const copy = getMessages(locale)["verification-code"];
   return (
     <Html lang={locale}>
       <Body
@@ -85,6 +81,7 @@ export const VerificationCode: TemplateComponent<{
           fontFamily,
           fontSize: 13,
           fontWeight: 400,
+          textAlign: "left",
         }}
       >
         <Section style={{ width: "100%" }}>
@@ -95,7 +92,7 @@ export const VerificationCode: TemplateComponent<{
               width: "100%",
               maxWidth: 1180,
               margin: "0 auto",
-              padding: "24px 40px",
+              padding: "24px 40px 0",
             }}
           >
             <Logo />
@@ -108,9 +105,16 @@ export const VerificationCode: TemplateComponent<{
             width: "100%",
             maxWidth: 1180,
             margin: "0 auto",
-            padding: "6px 40px 40px",
+            padding: "0 40px 40px",
           }}
         >
+          <Hr
+            style={{
+              borderColor: "#d3d5d8",
+              borderTopWidth: 1,
+              margin: "20px 0",
+            }}
+          />
           <Heading
             as="h1"
             style={{
@@ -129,16 +133,20 @@ export const VerificationCode: TemplateComponent<{
             role="presentation"
             cellPadding={0}
             cellSpacing={0}
-            style={{ borderCollapse: "collapse" }}
+            style={{
+              borderCollapse: "collapse",
+              margin: 0,
+              width: "100%",
+            }}
           >
             <tbody>
               <tr>
-                <td style={{ paddingTop: 24 }}>
+                <td style={{ paddingTop: 12 }}>
                   <OtpCode code={code} />
                 </td>
               </tr>
               <tr>
-                <td style={{ paddingTop: 22 }}>
+                <td style={{ paddingTop: 12 }}>
                   <Text
                     style={{
                       margin: 0,
