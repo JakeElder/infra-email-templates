@@ -2,7 +2,6 @@ import {
   Body,
   Container,
   Heading,
-  Hr,
   Html,
   Img,
   Section,
@@ -114,10 +113,9 @@ export const ChaisotVerificationCode: TemplateComponent<{
             padding: "0 40px 40px",
           }}
         >
-          <Hr
+          <div
             style={{
-              borderColor: "#d3d5d8",
-              borderTopWidth: 1,
+              borderTop: "1px solid #d3d5d8",
               margin: "20px 0",
             }}
           />
@@ -153,10 +151,9 @@ export const ChaisotVerificationCode: TemplateComponent<{
               </tr>
               <tr>
                 <td>
-                  <Hr
+                  <div
                     style={{
-                      borderColor: "#d3d5d8",
-                      borderTopWidth: 1,
+                      borderTop: "1px solid #d3d5d8",
                       margin: "24px 0 20px",
                     }}
                   />

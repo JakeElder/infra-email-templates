@@ -2,7 +2,6 @@ import {
   Body,
   Container,
   Heading,
-  Hr,
   Html,
   Img,
   Section,
@@ -108,10 +107,9 @@ export const VerificationCode: TemplateComponent<{
             padding: "0 40px 40px",
           }}
         >
-          <Hr
+          <div
             style={{
-              borderColor: "#d3d5d8",
-              borderTopWidth: 1,
+              borderTop: "1px solid #d3d5d8",
               margin: "20px 0",
             }}
           />
